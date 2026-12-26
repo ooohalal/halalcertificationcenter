@@ -1,0 +1,7 @@
+SEO package for the GitHub Pages website.
+- Unique title, description, canonical, Open Graph and structured data on the homepage and 8 sector landing pages.
+- Static HTML pages are linked from the homepage industry cards.
+- robots.txt and sitemap.xml are included.
+- industry.html query-based legacy page is noindex to avoid competing duplicate/thin URLs.
+- Search Console / Yandex Webmaster setup intentionally not performed.
+- Before publication, verify factual scope, standards, pricing and service availability; do not claim accreditation or guaranteed certification.
